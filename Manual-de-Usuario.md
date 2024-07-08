@@ -30,3 +30,36 @@ El objetivo principal de PupiLink es proporcionar una plataforma fácil de usar 
 - Sistema Operativo: Windows 10, macOS 10.13 o superior, Linux
 - Navegador Web: Última versión de Chrome, Firefox, Safari, o Edge
 - Lenguajes de Programación: Node.js, Typscript, React
+
+## 3. Navegación por la Aplicación
+
+### 3.1. Pantalla de Inicio
+Al iniciar PupiLink, serás recibido con la pantalla de inicio, donde puedes:
+- Ver y Filtrar los pupilajes disponibles.
+
+### 3.2. Menú de Navegación
+El menú de navegación, ubicado en la parte superior de la aplicación, incluye las siguientes secciones:
+- **Inicio:** Regresa a la pantalla de inicio.
+- **Mis Solicitudes:** Accede a los pupilajes que a los que has mandado solicitud
+- **Mis Anuncios:** Accede a los pupilajes que has creado,crea nuevos anuncios,y aceptas las solicitudes de tus anuncios
+
+
+## 4. Funcionalidades Principales
+
+### 4.1. Filtro de Pupilajes
+Para buscar un pupilaje:
+
+Navega a la seccion del filtro donde podras filtrar por precio mas bajo, precio mas alto, y tipo de pupilaje
+
+### 4.2. Contacto con Propietarios
+Para contactar al propietario de un pupilaje:
+1. Selecciona el pupilaje de la lista de resultados.
+2. Haz clic en **Enviar Solicitud**
+
+### 4.3. Gestión de Pupilajes Guardados
+Para gestionar tus pupilajes guardados:
+1. Navega a la sección **Mis Solicitudes**.
+2. Selecciona el pupilaje que deseas ver o gestionar.
+3. Realiza las acciones necesarias (eliminar).
+
+---
